@@ -24,3 +24,9 @@ Adapun langkah - langkah pembuatan antara lain sebagai berikut :
 6. Sekarang kita akan memasang beberapa komponen UI kedalam aplikasi dengan langkah berikut ini:
       * Memasukkan modul komponen Material Desain kedalam modul app.module.ts Buka file app.module.ts dan import modul 
 material desain seperti pada kode program berikut:
+        ![1](https://user-images.githubusercontent.com/62318181/79002331-6e00e380-7b7a-11ea-8768-d4b74c8956f1.JPG)
+
+      * Modul Toolbar sudah dimasukkan pada tahap pertama. Selanjutnya adalah memasukkan komponen MD kedalam file app.component.html. Hapus semua yang ada pada file tersebut dan ganti dengan komponen toolbar dibawah ini:
+        ![2](https://user-images.githubusercontent.com/62318181/79002454-bb7d5080-7b7a-11ea-89a7-0590b09ec7cb.JPG)
+
+        
