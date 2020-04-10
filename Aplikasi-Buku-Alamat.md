@@ -4,10 +4,10 @@ Adapun langkah - langkah pembuatan antara lain sebagai berikut :
 1. Pertama Install NodeJS dan Angular terlebih dahulu.
 2. Membuat project baru pada Angular , hal ini dapat dilakukan melalui cmd(command line). yaitu dengan memasukkan perintah 
    ng new buku-alamat, kemudian akan muncul output dialog would you like to add Angular Routing ? (y/N). kemudian ketikkan Y 
-   untuk membuat Angular routing yang berfungsi untuk mengatur navigasi halaman. 
+   untuk membuat Angular routing yang berfungsi untuk mengatur navigasi halaman. jika project berhasil dibuat akan muncul 
    seperti contoh dibawah ini : 
    ![buat folder](https://user-images.githubusercontent.com/62318181/79000172-57f12400-7b76-11ea-8573-1e2c23ee333b.JPG)
 
-   
+3.  
 
 
