@@ -14,6 +14,8 @@ Adapun langkah - langkah pembuatan antara lain sebagai berikut :
   jika perintah berhasil dibuat seperti gambar diatas,kemudian kita buka browser dan arahkan ke alamat localhost:4200. 
   yang Artinya dimana sistem Angular membuat server portable yang dapat diakses pada alamat domain localhost dengan port 4200.
 
-4.Setelah itu sebelum kita melanjutkan llebih jauh dalam pembuatan aplikasi alangkah lebih baik kita memahami struktur 
+4. Setelah itu sebelum kita melanjutkan llebih jauh dalam pembuatan aplikasi alangkah lebih baik kita memahami struktur 
    file pada Angular. seperti gambar dibawah ini : 
    ![1a](https://user-images.githubusercontent.com/62318181/79001215-46108080-7b78-11ea-975a-bdb9a6c2d4c9.JPG)
+
+5. Pada Project kali ini kita akan menggunakan Material Desain sebagai Framework UI, Material desain dapat diakses melalui http://material.angular.io. Untuk mengintegrasikan MD kedalam project Angular tulis perintah berikut ini:
