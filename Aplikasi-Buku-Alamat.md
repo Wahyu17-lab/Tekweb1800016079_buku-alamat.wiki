@@ -3,11 +3,14 @@ Pada praktikum kali ini akan membuat aplikasi buku alamat yang memenuhi fungsion
 Adapun langkah - langkah pembuatan antara lain sebagai berikut : 
 1. Pertama Install NodeJS dan Angular terlebih dahulu.
 2. Membuat project baru pada Angular , hal ini dapat dilakukan melalui cmd(command line). yaitu dengan memasukkan perintah 
-   ng new buku-alamat, kemudian akan muncul output dialog would you like to add Angular Routing ? (y/N). kemudian ketikkan Y 
-   untuk membuat Angular routing yang berfungsi untuk mengatur navigasi halaman. jika project berhasil dibuat akan muncul 
-   seperti contoh dibawah ini : 
+   ng new buku-alamat, kemudian akan muncul output dialog would you like to add Angular Routing ? (y/N). kemudian ketikkan 
+   Y  untuk membuat Angular routing yang berfungsi untuk mengatur navigasi halaman. jika project berhasil dibuat akan 
+   muncul seperti contoh dibawah ini : 
    ![buat folder](https://user-images.githubusercontent.com/62318181/79000172-57f12400-7b76-11ea-8573-1e2c23ee333b.JPG)
 
-3.  
+3. Kemudian kita masuk ke folder /project yang kita buat dengan perintah cd buku-alamat, lalu setelah berhasil masuk kita 
+   masukkan perintah ng serve seperti gambar di bawah ini: 
+   ![ng serve buku alamat](https://user-images.githubusercontent.com/62318181/79000894-ad7a0080-7b77-11ea-9401-ec322978cd1a.JPG)
+ 
 
 
