@@ -29,4 +29,16 @@ material desain seperti pada kode program berikut:
       * Modul Toolbar sudah dimasukkan pada tahap pertama. Selanjutnya adalah memasukkan komponen MD kedalam file app.component.html. Hapus semua yang ada pada file tersebut dan ganti dengan komponen toolbar dibawah ini:
         ![2](https://user-images.githubusercontent.com/62318181/79002454-bb7d5080-7b7a-11ea-89a7-0590b09ec7cb.JPG)
 
+7. Tambahkan CSS pada file app.component.css dengan kode seperti gambar dibawah ini : 
+   ![3](https://user-images.githubusercontent.com/62318181/79002660-2038ab00-7b7b-11ea-8fa7-7f1f00353786.JPG)
+
+8. Tambahkan modul komponen Button pada app.module.ts
+   ![4](https://user-images.githubusercontent.com/62318181/79002743-4fe7b300-7b7b-11ea-96e5-a17f36b61184.JPG)
+
+9. Tambahkan button pada app.component.html didalam Toolbar
+   ![6 (2)](https://user-images.githubusercontent.com/62318181/79002895-a654f180-7b7b-11ea-8423-7223642c903b.JPG)
+
+10. Memasukkan komponen Card, List, dan Icon kedalam app.module.ts
+    ![5](https://user-images.githubusercontent.com/62318181/79003031-eddb7d80-7b7b-11ea-8e0f-845f4e413633.JPG)
+
         
