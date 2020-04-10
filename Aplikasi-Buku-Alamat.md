@@ -15,12 +15,6 @@ Adapun langkah - langkah pembuatan antara lain sebagai berikut :
   yang Artinya dimana sistem Angular membuat server portable yang dapat diakses pada alamat domain localhost dengan port 
   4200.
 
-4. Setelah itu sebelum kita melanjutkan llebih jauh dalam pembuatan aplikasi alangkah lebih baik kita memahami struktur 
+4.Setelah itu sebelum kita melanjutkan llebih jauh dalam pembuatan aplikasi alangkah lebih baik kita memahami struktur 
    file pada Angular. seperti gambar dibawah ini : 
    ![1a](https://user-images.githubusercontent.com/62318181/79001215-46108080-7b78-11ea-975a-bdb9a6c2d4c9.JPG)
-
-
-5. 
- 
-
-
