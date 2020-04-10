@@ -12,8 +12,7 @@ Adapun langkah - langkah pembuatan antara lain sebagai berikut :
    masukkan perintah ng serve seperti gambar di bawah ini: 
    ![ng serve buku alamat](https://user-images.githubusercontent.com/62318181/79000894-ad7a0080-7b77-11ea-9401-ec322978cd1a.JPG)
   jika perintah berhasil dibuat seperti gambar diatas,kemudian kita buka browser dan arahkan ke alamat localhost:4200. 
-  yang Artinya dimana sistem Angular membuat server portable yang dapat diakses pada alamat domain localhost dengan port 
-  4200.
+  yang Artinya dimana sistem Angular membuat server portable yang dapat diakses pada alamat domain localhost dengan port 4200.
 
 4.Setelah itu sebelum kita melanjutkan llebih jauh dalam pembuatan aplikasi alangkah lebih baik kita memahami struktur 
    file pada Angular. seperti gambar dibawah ini : 
