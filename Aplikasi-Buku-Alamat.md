@@ -20,3 +20,7 @@ Adapun langkah - langkah pembuatan antara lain sebagai berikut :
 
 5. Pada Project kali ini kita akan menggunakan Material Desain sebagai Framework UI, Material desain dapat diakses melalui http://material.angular.io. Untuk mengintegrasikan MD kedalam project Angular tulis perintah berikut ini:
    ![install material](https://user-images.githubusercontent.com/62318181/79002072-e3b87f80-7b79-11ea-8471-284f90c1c17b.JPG)
+
+6. Sekarang kita akan memasang beberapa komponen UI kedalam aplikasi dengan langkah berikut ini:
+      * Memasukkan modul komponen Material Desain kedalam modul app.module.ts Buka file app.module.ts dan import modul 
+material desain seperti pada kode program berikut:
