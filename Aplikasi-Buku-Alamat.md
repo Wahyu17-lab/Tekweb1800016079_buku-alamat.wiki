@@ -47,6 +47,15 @@ material desain seperti pada kode program berikut:
 12. Menambahkan CSS pada app.component.css. CSS .container akan membuat tampilan card memiliki batas 100px di kanan dan kiri serta batas 50px di atas dan bawah.
     ![7](https://user-images.githubusercontent.com/62318181/79037378-8f091900-7bfa-11ea-8c8e-24c59137f8c7.JPG)
 
-13. 
+13. Membuat List menu
+    List menu merupakan komponen Material Desain untuk menampilkan daftar menu dalam tampilan popup yang muncul setelah sebuah tombol ditekan. Daftar menu yang akan kita tampilkan adalah DETAIL, EDIT, dan DELETE. Untuk lebih detail, lihat referensi pada https://material.angular.io/components/menu/examples. Pada tahap sebelumnya sudah memasukkan MatListModule kedalam app.module.ts. Maka untuk menambahkan menu pada list, kita tambahkan kode HTML pada file app.component.html yang sebelumnya sudah diberikan kode untuk menampilkan Card dan List. 
+    Aadapun cara menambahkan matmenu adalah sebagai berikut : 
+     * Tambahkan kode import matmenu pada app.module.ts seperti gambar dibawah ini : 
+       ![8b](https://user-images.githubusercontent.com/62318181/79037525-160ac100-7bfc-11ea-8fb0-78d9d26d783d.JPG)
+
+     * Kemudian tambahkan Kode yang saya tandai pada gambar dibawah ini , pada app.component.html.
+       ![9](https://user-images.githubusercontent.com/62318181/79037561-7994ee80-7bfc-11ea-81a1-85b8b8a42a37.JPG)
+
+14. 
 
         
