@@ -41,4 +41,6 @@ material desain seperti pada kode program berikut:
 10. Memasukkan komponen Card, List, dan Icon kedalam app.module.ts
     ![5](https://user-images.githubusercontent.com/62318181/79003031-eddb7d80-7b7b-11ea-8e0f-845f4e413633.JPG)
 
+11. Membuat Desain card pada app.component.html. Gambar 
+
         
