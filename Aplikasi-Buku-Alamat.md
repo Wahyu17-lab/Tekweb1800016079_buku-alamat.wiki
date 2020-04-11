@@ -69,6 +69,18 @@ material desain seperti pada kode program berikut:
        Pada saat komponen baru dibuat, secara otomatis sistem Angular juga menambahkan kode baru pada app.module.ts. Kode 
        baru tersebut sepert kode yang saya tendai pada gambar berikut:
       ![11b](https://user-images.githubusercontent.com/62318181/79037755-10ae7600-7bfe-11ea-80b7-1ff5408c7c17.JPG)
+
+     * Membuat desain HTML untuk menambahkan alamat baru. Pada file tambah-alamat/tambah-alamat.component.html buatlah 
+       kode HTML berikut:
+       ![11c](https://user-images.githubusercontent.com/62318181/79037869-f45f0900-7bfe-11ea-8103-6f5f019dafc1.JPG)
+
+     * Menambahkan perintah untuk menampilkan dialog dengan cara menambahkan kode pada file app.component.ts. Seperti 
+       gambar berikut : 
+       ![11d](https://user-images.githubusercontent.com/62318181/79037891-3be59500-7bff-11ea-869d-4979ce3c6b65.JPG)
+        
+     * Menambahkan trigger pada tombol TAMBAH ALAMAT yang ada pada Toolbar. Tombol tersebut digunakan untuk memanggil fungsi buatAlamat() yang sudah dibuat pada proses sebelum ini. Tambahkan perintah (click)="tambahAlamat()" pada file app.component.html.
+       ![11e](https://user-images.githubusercontent.com/62318181/79037921-75b69b80-7bff-11ea-97fc-2ec6ffe1523b.JPG)
+      
     
 
         
