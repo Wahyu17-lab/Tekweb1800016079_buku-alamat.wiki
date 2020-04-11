@@ -57,11 +57,14 @@ material desain seperti pada kode program berikut:
        ![9](https://user-images.githubusercontent.com/62318181/79037561-7994ee80-7bfc-11ea-81a1-85b8b8a42a37.JPG)
 
 14.Membuat Dialog Penambahan Alamat, Untuk menambahkan dialog dapat dilakukan dengan cara berikut ini : 
-     * Tambahkan modul MatDialog, MatFormField, dan MatInput pada app.module.ts, adapun contohnya seperti gambar dibawah ini : 
+     * Tambahkan modul MatDialog, MatFormField, dan MatInput pada app.module.ts, adapun contohnya seperti gambar dibawah 
+       ini : 
        ![10](https://user-images.githubusercontent.com/62318181/79037660-50c12900-7bfd-11ea-8dba-a8f3dd48787f.JPG)
-     * Kemudian , untuk membuat Component baru untuk membuat desain dialog. Melalui terminal,tuliskan perintah seperti gambar berikut.
+     * Kemudian , untuk membuat Component baru untuk membuat desain dialog. Melalui terminal,tuliskan perintah seperti 
+       gambar berikut.
        ![ng generate tambah alamat](https://user-images.githubusercontent.com/62318181/79037703-b01f3900-7bfd-11ea-905b-75b540ba1fc5.JPG)
-       Pada saat komponen baru dibuat, secara otomatis sistem Angular juga menambahkan kode baru pada app.module.ts. Kode baru tersebut sepert kode yang saya tendai pada gambar berikut:
+       Pada saat komponen baru dibuat, secara otomatis sistem Angular juga menambahkan kode baru pada app.module.ts. Kode 
+       baru tersebut sepert kode yang saya tendai pada gambar berikut:
       ![11b](https://user-images.githubusercontent.com/62318181/79037755-10ae7600-7bfe-11ea-80b7-1ff5408c7c17.JPG)
     
 
