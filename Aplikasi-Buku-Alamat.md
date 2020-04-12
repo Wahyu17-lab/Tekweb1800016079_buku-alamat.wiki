@@ -80,6 +80,40 @@ material desain seperti pada kode program berikut:
         
      * Menambahkan trigger pada tombol TAMBAH ALAMAT yang ada pada Toolbar. Tombol tersebut digunakan untuk memanggil fungsi buatAlamat() yang sudah dibuat pada proses sebelum ini. Tambahkan perintah (click)="tambahAlamat()" pada file app.component.html.
        ![11e](https://user-images.githubusercontent.com/62318181/79037921-75b69b80-7bff-11ea-97fc-2ec6ffe1523b.JPG)
+
+14. Membuat Dialog Detail Alamat , untuk membuat dialog detail alamat dapat dibuat dengan cara berikut : 
+     * Pertama masuk ke terminal lalu memasukkan perintah**__ ng generate component detail-alamat__**, seperti gambar dibawah ini: 
+    ![ng generate detail alamat](https://user-images.githubusercontent.com/62318181/79065603-efbc5280-7cdb-11ea-8302-70a304053c5a.JPG)
+
+     * Kemudian tambahkan kode HTML berikut ini pada detail-alamat.component.html seperti pada gambar berikut :
+       ![12](https://user-images.githubusercontent.com/62318181/79065627-14182f00-7cdc-11ea-85e1-125f4857bd8c.JPG)
+
+     * Setelah itu tambahkan komponen DetailAlamatComponent pada EntryComponents dalam file app.module.ts seperti gambar berikuut : 
+       ![14 (2)](https://user-images.githubusercontent.com/62318181/79065754-d7006c80-7cdc-11ea-8378-7ab7a91da75d.JPG)
+
+     * Lalu tambahkan juga komponen DetailAlamatComponent pada app.component.ts dan buat juga fungsi untuk membuka dialog, seperti gambar berikut : 
+       ![12b](https://user-images.githubusercontent.com/62318181/79065796-424a3e80-7cdd-11ea-9a3a-5157d3844ff0.JPG)
+
+     * Kemudian panggil fungsi detailAlamat() melalui tombol DETAIL pada list menu yang ada pada app.component.html , seperti gambar berikut : 
+       ![12c](https://user-images.githubusercontent.com/62318181/79065836-905f4200-7cdd-11ea-8451-df47749f359f.JPG)
+
+14. Membuat Dialog Konfirmasi Hapus Data, membuat dialog ini dapat dilakukan dengan cara berikut ini : 
+     * Pertama, membuat komponen dialog-konfirmasi menggunakan perintah berikut ini. Perintah ini adalah shortcut untuk membuat komponen baru pada Angular.
+        ![ng dialog konfirmasi](https://user-images.githubusercontent.com/62318181/79065921-1d0a0000-7cde-11ea-856c-ea56ee00e017.JPG)
+
+     * Setelah itu, Menambahkan DialogKonfirmasiComponent pada atribut entryComponents pada file app.module.ts seperti gambar berikut : 
+       ![14](https://user-images.githubusercontent.com/62318181/79065989-93a6fd80-7cde-11ea-98f4-20fd8ed6b86d.JPG)
+
+     * Lalu, import komponen DialogKonfirmasiComponent pada app.component.ts dan tambahkan fungsi untuk menampilkan dialog. Seperti gambar berikut : 
+       ![13](https://user-images.githubusercontent.com/62318181/79066050-04e6b080-7cdf-11ea-84f4-b4bcc526b122.JPG)
+
+     * Kemudian, tambahkan kode HTML pada file dialog-konfirmasi/dialog-konfirmasi.html seperti gambar berikut : 
+       ![13b](https://user-images.githubusercontent.com/62318181/79066103-57c06800-7cdf-11ea-87e4-34be0da7f9f3.JPG)
+
+     * Lanjut dengan menambahkan fungsi konfirmasi() pada dialog-konfirmasi/dialog-konfirmasi.ts untuk memberikan nilai true saat pengguna menekan tombol Ya, Hapus!. Seperti gambar berikut : 
+       ![13c](https://user-images.githubusercontent.com/62318181/79066165-e6cd8000-7cdf-11ea-9105-b84b4de1c97a.JPG) 
+
+        
       
     
 
