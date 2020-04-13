@@ -81,7 +81,7 @@ material desain seperti pada kode program berikut:
      * Menambahkan trigger pada tombol TAMBAH ALAMAT yang ada pada Toolbar. Tombol tersebut digunakan untuk memanggil fungsi buatAlamat() yang sudah dibuat pada proses sebelum ini. Tambahkan perintah (click)="tambahAlamat()" pada file app.component.html.
        ![11e](https://user-images.githubusercontent.com/62318181/79037921-75b69b80-7bff-11ea-97fc-2ec6ffe1523b.JPG)
 
-14. Membuat Dialog Detail Alamat , untuk membuat dialog detail alamat dapat dibuat dengan cara berikut : 
+15. Membuat Dialog Detail Alamat , untuk membuat dialog detail alamat dapat dibuat dengan cara berikut : 
      * Pertama masuk ke terminal lalu memasukkan perintah**__ ng generate component detail-alamat__**, seperti gambar dibawah ini: 
     ![ng generate detail alamat](https://user-images.githubusercontent.com/62318181/79065603-efbc5280-7cdb-11ea-8302-70a304053c5a.JPG)
 
@@ -97,7 +97,7 @@ material desain seperti pada kode program berikut:
      * Kemudian panggil fungsi detailAlamat() melalui tombol DETAIL pada list menu yang ada pada app.component.html , seperti gambar berikut : 
        ![12c](https://user-images.githubusercontent.com/62318181/79065836-905f4200-7cdd-11ea-8451-df47749f359f.JPG)
 
-14. Membuat Dialog Konfirmasi Hapus Data, membuat dialog ini dapat dilakukan dengan cara berikut ini : 
+16. Membuat Dialog Konfirmasi Hapus Data, membuat dialog ini dapat dilakukan dengan cara berikut ini : 
      * Pertama, membuat komponen dialog-konfirmasi menggunakan perintah berikut ini. Perintah ini adalah shortcut untuk membuat komponen baru pada Angular.
         ![ng dialog konfirmasi](https://user-images.githubusercontent.com/62318181/79065921-1d0a0000-7cde-11ea-856c-ea56ee00e017.JPG)
 
@@ -113,14 +113,46 @@ material desain seperti pada kode program berikut:
      * Lanjut dengan menambahkan fungsi konfirmasi() pada dialog-konfirmasi/dialog-konfirmasi.ts untuk memberikan nilai true saat pengguna menekan tombol Ya, Hapus!. Seperti gambar berikut : 
        ![13c](https://user-images.githubusercontent.com/62318181/79066165-e6cd8000-7cdf-11ea-9105-b84b4de1c97a.JPG) 
 
-15. Membuat API menggunakan Codeigniter, untuk membuat API menggunakan Condeigniter dapat dilakukan dengan beberapa cara berikut ini : 
+17. Membuat API menggunakan Codeigniter, untuk membuat API menggunakan Condeigniter dapat dilakukan dengan beberapa cara berikut ini : 
      * Pertama, seperti yang ada modul Unduh file dari repositori github https://github.com/faridsurya/restapi_codeigniter3 .
      * Kemudian, Ekstraks file aplikasi dan pindahkan pada folder htdocs pada XAMPP. lalu ubah nama folder menjadi rest-api. Seperti gambar berikut : 
       ![htdocs](https://user-images.githubusercontent.com/62318181/79117889-88bf9c00-7db6-11ea-8479-23787a114149.JPG)
       lalu pastikan isi file seperti dibawah ini : 
       ![rest-api](https://user-images.githubusercontent.com/62318181/79117894-8eb57d00-7db6-11ea-9bc7-4631d0894993.JPG)
 
+18. Mengatur Koneksi HTTP Angular, dapat dilakukan dengan cara berikut ini : 
+     * Pertama, kita perlu untuk memasang modul HTTP pada app.module.ts seperti  pada gambar berikut:
+       ![14](https://user-images.githubusercontent.com/62318181/79118427-1e0f6000-7db8-11ea-86a4-6dd71637dbf2.JPG)
 
+     * Berikutnya adalah membuat api.service.ts dengan menjalankan perintah ng g service api pada terminal.Perintah akan menciptakan dua file yaitu api.service.spec.ts dan api.service.ts. Adapun dapat dilihat pada gambar berikut : 
+       ![ng service api](https://user-images.githubusercontent.com/62318181/79118655-ad1c7800-7db8-11ea-94a1-6e9a10ff1251.JPG)
+
+     * Kemudian update kode pada file api.service.ts seperti gambar berikut : 
+       ![15](https://user-images.githubusercontent.com/62318181/79118942-5d8a7c00-7db9-11ea-8cd7-7dfd2a418c10.JPG)
+
+     * Selanjutnya adalah membuat fungsi pada api.service.ts seperti gambar berikut :
+       ![15b](https://user-images.githubusercontent.com/62318181/79118799-097f9780-7db9-11ea-8c1a-ea44db2525ce.JPG)
+
+     * Setelah itu, memanggil data pada server melalui komponen app.component.ts seperti gambar berikut : 
+       ![15c](https://user-images.githubusercontent.com/62318181/79119084-b1956080-7db9-11ea-84ea-d122f74aadb3.JPG)
+
+     * Jalankan aplikasi Angular dan periksa halaman console pada browser. Fokus pada bagian Network dan perhatikan gambar berikut:
+       ![tampilan stts oke](https://user-images.githubusercontent.com/62318181/79119199-f7522900-7db9-11ea-9d25-ae3b37cf7f6b.JPG)
+
+19. Menampilkan Data Server, Kali ini kita akan menampilkan data yang bersumber dari server dan menampilkannya pada aplikasi angular. Namun sebelum itu kita harus meyediakan data pada API, hal itu dapat dilakukan dengan mengikuti langkah berikut :
+     * Pertama, Membuat Mysql database. Untuk melakukan hal ini, buatlah data dummy pada Mysql database. Buka aplikasi Phpmyadmin melalui browser dengan alamat localhost/phpmyadmin. Lalu buatlah database baru dengan nama buku_alamat. Seperti gambar berikut ini : 
+       ![struktur tabel](https://user-images.githubusercontent.com/62318181/79119760-52d0e680-7dbb-11ea-9e24-ec1aa6a33a5d.JPG)
+
+     * Buatlah data sample dengan mengeksekusi kode sql berikut ini: INSERT INTO `alamat` (`id`, `nama`, `hp`, `email`, `alamat`, `kota`, `propinsi`,`kodepos`) VALUES (NULL, 'Hasanuddin', '0868393826', 'hasanudin@gmail.com', 'Jl. Kenangan No. 66 Umbulharjo', 'Yogyakarta', 'DIY','23456');
+       ![insertbd](https://user-images.githubusercontent.com/62318181/79119864-90357400-7dbb-11ea-9327-2469a45009e8.JPG)
+
+     * Buka file pada application/config/database.php dan isikan buku_alamat pada atribut database sesuai dengan nama database yang sudah kita buat pada langkah pertama. seperti gambar berikut : 
+        ![16](https://user-images.githubusercontent.com/62318181/79120001-ee625700-7dbb-11ea-8210-3522da86b906.JPG)
+
+     * Berikutnya buka file application/controllers/Api.php yang ada pada aplikasi API Codeigniter.
+       ![16b](https://user-images.githubusercontent.com/62318181/79120095-33868900-7dbc-11ea-9a2b-170f2dfebda6.JPG)
+
+       
 
         
       
