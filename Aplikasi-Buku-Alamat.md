@@ -165,9 +165,30 @@ material desain seperti pada kode program berikut:
      * hasilnya :
        ![tampilan17](https://user-images.githubusercontent.com/62318181/79120842-1652ba00-7dbe-11ea-9659-6e41125fd4b0.JPG)
  
-       
+21. Menambahkan Data Baru, hal in dapat dilakukan dengan langkah berikut :
+     * Pertama, buka kembali file api.service.ts dan sesuaikan kode sehingga menjadi seperti dibawah ini:  
+       ![18](https://user-images.githubusercontent.com/62318181/79121078-a8f35900-7dbe-11ea-9189-be62ef6980fa.JPG)
+     
+     * Kedua, buka file tambah-alamat.component.ts. Sesuaikan kode terhadap seperti gambar berikut:
+       ![18b](https://user-images.githubusercontent.com/62318181/79121142-cde7cc00-7dbe-11ea-9413-44529dbbae76.JPG)
+  
+     * Ketiga, buka file tambah-alamat.component.html dan sesuaikan sehigga kode menjadi seperti berikut ini:   
+       ![18c](https://user-images.githubusercontent.com/62318181/79121264-1901df00-7dbf-11ea-92bf-8c72dd752524.JPG)
 
+     * Keempat, tambahkan modul Form pada app.module.ts. Buka file tersebut dan sesuaikan kode dengan gambar berikut:
+       ![18c](https://user-images.githubusercontent.com/62318181/79121264-1901df00-7dbf-11ea-92bf-8c72dd752524.JPG)
+
+22. Membuat List Daftar Alamat Otomatis Diperbarui, Untuk membuat data secara otomatis diperbarui ketika terdapat pembaruan data, buka file app.component.ts dan sesuaikan kode menjadi seperti gambar dibawah ini:
+    ![18e](https://user-images.githubusercontent.com/62318181/79121607-e1dffd80-7dbf-11ea-94ef-25893f0aa6db.JPG)
+  
+23. Menampilkan Data, Kita akan melakukan modifikasi kode agar data yang ditampilkan merupakan data yang sebenarnya. Ikuti langkah berikut:
+     * Pertama, sesuaiakan trigger pada tombol yang membuka dialog detail data pada file app.component.html.
+       ![a](https://user-images.githubusercontent.com/62318181/79121782-55820a80-7dc0-11ea-8c39-eec4170695c8.JPG)
+     * Kedua, buka file app.component.ts dan sesuaikan kode dengan kode berikut:
+       
+     * Kedua, sesuaikan kode pada app.component.ts sehingga fungsi untuk menampilkan dialog formulir menjadi seperti berikut:
         
+     * Ketiga, sesuaikan file tambah-alamat.component.ts menjadi seperti di bawah ini:
       
     
 
