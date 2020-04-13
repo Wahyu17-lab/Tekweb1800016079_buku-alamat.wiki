@@ -152,6 +152,19 @@ material desain seperti pada kode program berikut:
      * Berikutnya buka file application/controllers/Api.php yang ada pada aplikasi API Codeigniter.
        ![16b](https://user-images.githubusercontent.com/62318181/79120095-33868900-7dbc-11ea-9a2b-170f2dfebda6.JPG)
 
+20. Menampilkan Data pada Aplikasi Angular, kali ini kita akan menampilkan data yang tersedia pada API pada daftar alamat yang sudah kita buat sebelumnya di aplikasi Angular. Ikuti langkah berikut:
+     * Pertama, update file api.service.ts sehingga menjadi seperti gambar berikut:
+       ![18](https://user-images.githubusercontent.com/62318181/79120515-46e62400-7dbd-11ea-9dcd-c9c7b0b623b4.JPG)
+ 
+     * kedua, Update file app.component.ts lalu jalankan aplikasi Angular dan periksa apakah data alamat yang disediakan oleh API Codeigniter sudah tesedia dengan memeriksa Network pada Browser.seperti gambar berikut : 
+       ![15c](https://user-images.githubusercontent.com/62318181/79120617-84e34800-7dbd-11ea-9667-40606cc1467d.JPG)
+
+     * Ketiga, update file app.component.html sehingga seperti pada gambar berikut:
+       ![17](https://user-images.githubusercontent.com/62318181/79120782-ee635680-7dbd-11ea-953d-c81d86f916c3.JPG)
+
+     * hasilnya :
+       ![tampilan17](https://user-images.githubusercontent.com/62318181/79120842-1652ba00-7dbe-11ea-9659-6e41125fd4b0.JPG)
+ 
        
 
         
