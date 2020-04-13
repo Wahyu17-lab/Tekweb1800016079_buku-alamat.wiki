@@ -113,6 +113,15 @@ material desain seperti pada kode program berikut:
      * Lanjut dengan menambahkan fungsi konfirmasi() pada dialog-konfirmasi/dialog-konfirmasi.ts untuk memberikan nilai true saat pengguna menekan tombol Ya, Hapus!. Seperti gambar berikut : 
        ![13c](https://user-images.githubusercontent.com/62318181/79066165-e6cd8000-7cdf-11ea-9105-b84b4de1c97a.JPG) 
 
+15. Membuat API menggunakan Codeigniter, untuk membuat API menggunakan Condeigniter dapat dilakukan dengan beberapa cara berikut ini : 
+     * Pertama, seperti yang ada modul Unduh file dari repositori github https://github.com/faridsurya/restapi_codeigniter3 .
+     * Kemudian, Ekstraks file aplikasi dan pindahkan pada folder htdocs pada XAMPP. lalu ubah nama folder menjadi rest-api. Seperti gambar berikut : 
+      ![htdocs](https://user-images.githubusercontent.com/62318181/79117889-88bf9c00-7db6-11ea-8479-23787a114149.JPG)
+      lalu pastikan isi file seperti dibawah ini : 
+      ![rest-api](https://user-images.githubusercontent.com/62318181/79117894-8eb57d00-7db6-11ea-9bc7-4631d0894993.JPG)
+
+
+
         
       
     
