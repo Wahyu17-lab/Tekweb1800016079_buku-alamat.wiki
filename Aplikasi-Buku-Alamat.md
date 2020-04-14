@@ -190,4 +190,17 @@ material desain seperti pada kode program berikut:
        ![c1](https://user-images.githubusercontent.com/62318181/79229582-76fcf800-7e8d-11ea-9974-0a4525cb3b60.JPG)
      * Keempat, buka file detail-alamat.component.html dan sesuaikan kode menjadi seperti berikut ini:
        ![c2](https://user-images.githubusercontent.com/62318181/79229720-b3c8ef00-7e8d-11ea-9ecd-e6a6fb8e9729.JPG)
+
+24. Memperbarui Data, Untuk memperbarui data, kita akan menggunakan desain UI yang sama dengan fungsi penambahan data. Kita akan melakukan modifikasi pada file tambah-alamat.component.ts sehingga dapat berfungsi juga untuk melakukan pembaruan data. Lakukan langkah berikut:
+    * Pertama, buka file app.component.html dan pastikan tombol Edit Data sudah memuat perintah untuk membuka dialog, dilengkapi dengan parameter item (editAlamat(item)).
+      ![c3](https://user-images.githubusercontent.com/62318181/79230258-803a9480-7e8e-11ea-90b1-8c2dcf617213.JPG)
+    * Kedua, sesuaikan kode pada app.component.ts sehingga fungsi untuk menampilkan dialog formulir menjadi seperti berikut:
+      ![c4](https://user-images.githubusercontent.com/62318181/79230421-c2fc6c80-7e8e-11ea-8251-7f13a09a1bae.JPG)
+    * Ketiga, sesuaikan file tambah-alamat.component.ts menjadi seperti di bawah ini:
+      ![c5](https://user-images.githubusercontent.com/62318181/79230610-11aa0680-7e8f-11ea-8aa7-6ff3abee35a6.JPG)
+
+25. Menghapus Data, Untuk menambahka fungsi penghapusan data, kita perlu untuk melakukan modifikasi pada app.component.ts. Sesuaikan kode sehigga menjadi seperti berikut:
+    ![c6](https://user-images.githubusercontent.com/62318181/79230864-6f3e5300-7e8f-11ea-9371-1bda7357eef8.JPG)
+    Pastikan perintah hapus pada tombol sudah dilengkapi dengan paramter id data.
+    ![c7](https://user-images.githubusercontent.com/62318181/79231074-b88ea280-7e8f-11ea-8134-920abcc3fe73.JPG)
         
