@@ -203,4 +203,11 @@ material desain seperti pada kode program berikut:
     ![c6](https://user-images.githubusercontent.com/62318181/79230864-6f3e5300-7e8f-11ea-9371-1bda7357eef8.JPG)
     Pastikan perintah hapus pada tombol sudah dilengkapi dengan paramter id data.
     ![c7](https://user-images.githubusercontent.com/62318181/79231074-b88ea280-7e8f-11ea-8134-920abcc3fe73.JPG)
+
+26. Mendistribusikan Aplikasi ke Website
+Semua fungsi CRUD pada aplikasi Angular sudah tersedia. Tahap terakhir adalah mendistribusikan aplikasi Angular agar dapat dijalankan pada browser. Jalankan perintah ng build --base-href ./, seperti pada gambar berikut ini:
+   ![ng build](https://user-images.githubusercontent.com/62318181/79231396-2e930980-7e90-11ea-8f0a-91ffab6f0ed5.JPG)
+   Perintah tersebut akan menciptakan folder dist pada proyek Angular.
+   ![c8](https://user-images.githubusercontent.com/62318181/79231599-86317500-7e90-11ea-9c99-687645307e66.JPG)
+
         
