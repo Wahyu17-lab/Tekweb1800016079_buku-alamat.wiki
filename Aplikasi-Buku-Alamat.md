@@ -210,4 +210,9 @@ Semua fungsi CRUD pada aplikasi Angular sudah tersedia. Tahap terakhir adalah me
    Perintah tersebut akan menciptakan folder dist pada proyek Angular.
    ![c8](https://user-images.githubusercontent.com/62318181/79231599-86317500-7e90-11ea-9c99-687645307e66.JPG)
 
+Hasil :
+  ![hasil](https://user-images.githubusercontent.com/62318181/79231958-12439c80-7e91-11ea-86ba-82c55e3d424d.JPG)
+![hasil (2)](https://user-images.githubusercontent.com/62318181/79231965-140d6000-7e91-11ea-8c43-dcbae4d20aea.JPG)
+
+
         
