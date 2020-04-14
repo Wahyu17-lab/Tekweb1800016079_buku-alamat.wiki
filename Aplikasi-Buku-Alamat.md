@@ -185,11 +185,9 @@ material desain seperti pada kode program berikut:
      * Pertama, sesuaiakan trigger pada tombol yang membuka dialog detail data pada file app.component.html.
        ![a](https://user-images.githubusercontent.com/62318181/79121782-55820a80-7dc0-11ea-8c39-eec4170695c8.JPG)
      * Kedua, buka file app.component.ts dan sesuaikan kode dengan kode berikut:
-       
-     * Kedua, sesuaikan kode pada app.component.ts sehingga fungsi untuk menampilkan dialog formulir menjadi seperti berikut:
-        
-     * Ketiga, sesuaikan file tambah-alamat.component.ts menjadi seperti di bawah ini:
-      
-    
-
+       ![c](https://user-images.githubusercontent.com/62318181/79229114-b545e780-7e8c-11ea-8e27-e7df16f6c7f4.JPG)   
+     * Ketiga, buka file detail-alamat.component.ts dan sesuaikan kode menjadi seperti berikut:
+       ![c1](https://user-images.githubusercontent.com/62318181/79229582-76fcf800-7e8d-11ea-9974-0a4525cb3b60.JPG)
+     * Keempat, buka file detail-alamat.component.html dan sesuaikan kode menjadi seperti berikut ini:
+       ![c2](https://user-images.githubusercontent.com/62318181/79229720-b3c8ef00-7e8d-11ea-9ecd-e6a6fb8e9729.JPG)
         
